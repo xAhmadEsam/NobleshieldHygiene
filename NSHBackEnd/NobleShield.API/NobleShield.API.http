@@ -1,0 +1,6 @@
+@host = http://localhost:5140
+
+GET {{host}}/health
+Accept: text/plain
+
+###
