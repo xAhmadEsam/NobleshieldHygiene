@@ -120,6 +120,27 @@ body.no-scroll {
             color: var(--secondary-color) !important;
         }
 
+        .language-switch {
+            border: 0;
+            background: transparent;
+            font: inherit;
+        }
+
+        html[dir="rtl"] .navbar-nav {
+            margin-right: auto !important;
+            margin-left: 0 !important;
+        }
+
+        html[dir="rtl"] .content-section ul {
+            margin-right: 20px;
+            margin-left: 0;
+        }
+
+        html[dir="rtl"] .cert-level {
+            border-left: 0;
+            border-right: 4px solid var(--secondary-color);
+        }
+
         /* Hero Section */
         .hero-section {
             background: linear-gradient(135deg, var(--primary-color) 0%, #2c6ba8 100%);
@@ -347,6 +368,16 @@ body.no-scroll {
         #courseModal .modal-dialog {
             max-width: 760px; /* keep modal reasonably wide on desktop */
         }
+
+        #courseModal {
+            overflow-y: auto;
+            z-index: 1050;
+        }
+
+        .modal-backdrop {
+            z-index: 1040;
+        }
+
         #courseModal .modal-content {
             max-height: 90vh; /* limit modal height to 70% of viewport */
             overflow-y: auto; /* scroll inside modal if content is taller */

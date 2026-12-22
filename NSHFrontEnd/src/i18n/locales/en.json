@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "coverage": "Coverage",
+    "contact": "Contact",
+    "switchLanguage": "العربية",
+    "switchLanguageLabel": "Switch language to Arabic"
+  },
+  "hero": {
+    "heading": "Protect Your Brand with Certified Food Safety Training",
+    "description": "Build consumer trust and meet United Kingdom food safety regulations with UK and European recognized HACCP and NobleShield Food Safety certification courses.",
+    "cta": "Enquire / Book a Course",
+    "logoAlt": "NobleShield Hygiene Logo"
+  },
+  "gallery": {
+    "foodAlt": "Food Safety Training",
+    "foodCaption": "Professional Food Safety Training",
+    "haccpAlt": "HACCP Certification",
+    "haccpCaption": "HACCP Certification Programs"
+  },
+  "intro": {
+    "title": "Food Safety & HACCP Training",
+    "lead": "Noble Shield Certified Courses in the United Kingdom",
+    "first": "The NobleShield Food Safety and HACCP certification courses offered by NobleShield Hygiene are designed to help food industry professionals maintain the highest standards of hygiene, safety, and quality control.",
+    "second": "Delivered across key locations, these courses support food producers, caterers, and hospitality businesses in meeting both United Kingdom - London and international food safety standards.",
+    "third": "Our training goes beyond compliance — it empowers teams to understand food hazards, implement effective controls, and protect customers and brand reputation through safe handling, preparation, and storage practices."
+  },
+  "courseCoverage": {
+    "title": "What the Course Covers",
+    "description": "The Food Safety and HACCP training is structured to match the operational needs of different sectors across the United Kingdom, from industrial kitchens to logistics hubs and remote sites."
+  },
+  "levels": {
+    "title": "Available Certification Levels",
+    "level1": "Level 1 International Award in Food Safety",
+    "level2": "Level 2 International Award in Food Safety",
+    "level3": "Level 3 International Award in Food Safety",
+    "haccp": "HACCP and Management"
+  },
+  "modules": {
+    "title": "Key Learning Modules",
+    "items": [
+      "Introduction to foodborne illnesses and contamination",
+      "Principles of personal hygiene and cross-contamination control",
+      "HACCP (Hazard Analysis and Critical Control Points) methodology",
+      "Food storage, temperature control, and sanitation practices",
+      "Cleaning schedules and pest management",
+      "Internal audits and documentation for food safety compliance"
+    ],
+    "note": "All modules align with United Kingdom food safety regulations and internationally accepted hygiene standards."
+  },
+  "attendees": {
+    "title": "Who Should Attend",
+    "items": [
+      "Food handlers, chefs, and catering teams",
+      "Quality assurance and HSE officers in the food sector",
+      "Supervisors and managers overseeing food production or service",
+      "Managers and site caterers serving large workforces",
+      "Professionals in hospitality, healthcare, and industrial catering"
+    ]
+  },
+  "outcomes": {
+    "title": "Learning Outcomes",
+    "lead": "Upon completing the NobleShield Food Safety and HACCP certification course, participants will be able to:",
+    "items": [
+      "Identify contamination risks and critical control points",
+      "Implement HACCP principles to prevent foodborne hazards",
+      "Maintain compliance with United Kingdom food safety regulations and ISO 22000 requirements",
+      "Train colleagues on hygiene and cleaning standards",
+      "Prepare documentation for internal audits and client inspections"
+    ],
+    "description": "Each course combines theoretical knowledge with practical demonstrations, including contamination control exercises, hygiene inspections, and audit preparation."
+  },
+  "certification": {
+    "title": "Certification",
+    "first": "Successful candidates receive an internationally recognized NobleShield Food Safety certificate, accepted across the United Kingdom and Europe.",
+    "second": "This certification strengthens company compliance with local authorities and ISO 22000 / HACCP requirements, making it essential for tenders, audits, and client contracts."
+  },
+  "business": {
+    "title": "How Food Safety Certification Strengthens Businesses in the United Kingdom",
+    "first": "In the United Kingdom's diverse and fast-growing food industry — from fine dining to large-scale industrial catering — food safety is not optional; it is essential for operational continuity.",
+    "second": "Certified HACCP and Food Safety training from NobleShield Hygiene helps businesses reduce risk and improve efficiency at every level."
+  },
+  "footer": {
+    "tagline": "Professional Food Safety Training & Certification",
+    "home": "Home",
+    "courses": "Courses",
+    "coverage": "Coverage",
+    "contact": "Contact Us",
+    "locationLabel": "Location:",
+    "location": "London 159 Kilburn High Road NW6 7HU",
+    "phoneLabel": "Phone:",
+    "emailLabel": "Email:",
+    "copyright": "© 2026 NobleShield Hygiene. All rights reserved."
+  },
+  "enquiry": {
+    "title": "Course Availability Enquiry",
+    "name": "Full name",
+    "namePlaceholder": "Your full name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone",
+    "phonePlaceholder": "+44 7123 456789",
+    "course": "Course selection",
+    "chooseCourse": "-- choose a course --",
+    "subject": "Subject",
+    "subjectPlaceholder": "Message subject",
+    "message": "Message",
+    "messagePlaceholder": "Any additional details (preferred dates, number of attendees, location...)",
+    "sendWhatsApp": "Send via WhatsApp",
+    "sendEmail": "Send Email",
+    "close": "Close",
+    "required": "Please fill in all fields before sending.",
+    "messageName": "Name",
+    "messageEmail": "Email",
+    "messagePhone": "Phone",
+    "messageCourse": "Course",
+    "messageSubject": "Subject",
+    "messageMessage": "Message",
+    "courseOptions": {
+      "level1": "Level 1 International Award in Food Safety",
+      "level2": "Level 2 International Award in Food Safety",
+      "level3": "Level 3 International Award in Food Safety",
+      "haccp": "HACCP and Management",
+      "group": "Custom / Group Booking"
+    }
+  },
+  "floating": {
+    "whatsapp": "WhatsApp us on +447526098834",
+    "phone": "Call +447526098834"
+  }
+}
