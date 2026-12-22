@@ -1,4 +1,6 @@
 
+using NobleShield.Infrastructure;
+
 namespace NobleShield.API
 {
     public class Program
@@ -11,6 +13,7 @@ namespace NobleShield.API
             builder.Services.AddHealthChecks();
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
+            builder.Services.AddInfrastructure(builder.Configuration);
 
             var app = builder.Build();
 
