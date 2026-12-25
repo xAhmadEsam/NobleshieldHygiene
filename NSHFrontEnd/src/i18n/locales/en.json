@@ -125,6 +125,21 @@
       "group": "Custom / Group Booking"
     }
   },
+  "adminLogin": {
+    "pageTitle": "Admin Login | NobleShield Hygiene",
+    "heading": "Administrator Login",
+    "description": "Sign in to the NobleShield administration area.",
+    "username": "Username",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Sign In",
+    "switchLanguage": "العربية",
+    "switchLanguageLabel": "Switch language to Arabic",
+    "error": "The username or password is incorrect.",
+    "success": "You are now signed in.",
+    "backToSite": "Return to the main site"
+  },
   "floating": {
     "whatsapp": "WhatsApp us on +447526098834",
     "phone": "Call +447526098834"

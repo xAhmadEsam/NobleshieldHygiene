@@ -125,6 +125,21 @@
       "group": "حجز مخصص / مجموعة"
     }
   },
+  "adminLogin": {
+    "pageTitle": "تسجيل دخول الإدارة | NobleShield Hygiene",
+    "heading": "دخول المسؤول",
+    "description": "سجّل الدخول إلى قسم إدارة NobleShield.",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "submit": "تسجيل الدخول",
+    "switchLanguage": "English",
+    "switchLanguageLabel": "Switch language to English",
+    "error": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+    "success": "تم تسجيل الدخول بنجاح.",
+    "backToSite": "العودة إلى الموقع الرئيسي"
+  },
   "floating": {
     "whatsapp": "راسلنا عبر واتساب على الرقم +447526098834",
     "phone": "اتصل على الرقم +447526098834"
